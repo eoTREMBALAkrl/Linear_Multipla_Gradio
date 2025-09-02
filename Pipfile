@@ -1,0 +1,24 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+pandas = "*"
+scikit-learn = "*"
+scipy = "*"
+matplotlib = "*"
+statsmodels = "*"
+fastapi = "*"
+uvicorn = "*"
+pydantic = "*"
+pingouin = "*"
+seaborn = "*"
+gradio = "*"
+ipykernel = "*"
+ipywidgets = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.13"
